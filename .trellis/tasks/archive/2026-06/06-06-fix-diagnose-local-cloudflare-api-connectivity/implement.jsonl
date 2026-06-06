@@ -1,0 +1,3 @@
+{"file": ".trellis/tasks/06-06-fix-diagnose-local-cloudflare-api-connectivity/prd.md", "reason": "Security and local connectivity requirements for the fix."}
+{"file": ".trellis/spec/shared/cloudflare-dns-session-contract.md", "reason": "Session-token and safe upstream error contract."}
+{"file": ".trellis/spec/shared/dependency-versions.md", "reason": "Cloudflare Workers local runtime constraints."}

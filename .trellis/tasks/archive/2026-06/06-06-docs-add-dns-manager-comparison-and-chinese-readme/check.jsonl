@@ -1,0 +1,2 @@
+{"file": ".trellis/tasks/06-06-docs-add-dns-manager-comparison-and-chinese-readme/prd.md", "reason": "Verify every documentation acceptance criterion."}
+{"file": ".trellis/tasks/06-06-docs-add-dns-manager-comparison-and-chinese-readme/research/comparable-cloudflare-dns-tools.md", "reason": "Check comparison claims against public project documentation."}

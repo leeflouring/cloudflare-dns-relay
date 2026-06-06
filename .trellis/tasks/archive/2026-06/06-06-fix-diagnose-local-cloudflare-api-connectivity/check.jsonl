@@ -1,0 +1,2 @@
+{"file": ".trellis/tasks/06-06-fix-diagnose-local-cloudflare-api-connectivity/prd.md", "reason": "Verify the proxy diagnosis and security acceptance criteria."}
+{"file": ".trellis/spec/shared/cloudflare-dns-session-contract.md", "reason": "Verify safe token handling and upstream error behavior."}

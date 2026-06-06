@@ -1,0 +1,4 @@
+{"file": ".trellis/spec/shared/cloudflare-dns-session-contract.md", "reason": "Cross-layer contract for session-only tokens, DNS validation, snapshots, templates, and tests."}
+{"file": ".trellis/spec/shared/dependency-versions.md", "reason": "Workers compatibility date must be accepted by the installed workerd and Miniflare runtime."}
+{"file": ".trellis/tasks/06-06-cloudflare-dns-manager/prd.md", "reason": "MVP requirements and acceptance criteria used for final verification."}
+{"file": ".trellis/tasks/06-06-cloudflare-dns-manager/research/cloudflare-auth-and-dns-api.md", "reason": "Official Cloudflare authorization, Access, and DNS API decisions."}
